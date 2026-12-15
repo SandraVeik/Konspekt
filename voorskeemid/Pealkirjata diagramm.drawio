@@ -1,0 +1,243 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="LgPB5sNwQFQCjECS0t2X">
+    <mxGraphModel dx="3127" dy="1226" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h3b48OMThnKU2D1GfSD8-1" value="ALGUS" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="10" y="90" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-2" target="h3b48OMThnKU2D1GfSD8-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-2" value="VÕTA KAPIST&amp;nbsp;&lt;div&gt;KAAL&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-3" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-4" target="h3b48OMThnKU2D1GfSD8-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="1090" />
+              <mxPoint x="80" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-4" target="h3b48OMThnKU2D1GfSD8-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-4" value="KAS BANAANI KOOR&lt;div&gt;SEGAB MIND?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="980" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-5" target="h3b48OMThnKU2D1GfSD8-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-5" value="MÕÕDA KAALUG A65 G&amp;nbsp;&lt;div&gt;KAERAHELBEID&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-6" target="h3b48OMThnKU2D1GfSD8-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-6" value="VÕTA KAPIST&amp;nbsp;&lt;div&gt;SUUR TOPS&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-7" target="h3b48OMThnKU2D1GfSD8-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-7" value="PANE&amp;nbsp;&lt;div&gt;KAERAHELBED&lt;/div&gt;&lt;div&gt;TOPSI&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="10" y="580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-8" value="VÕTA BANAAN JA KOORI ÄRA" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="10" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-9" target="h3b48OMThnKU2D1GfSD8-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-9" target="h3b48OMThnKU2D1GfSD8-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-9" value="PANE BANAAN KA TOPSI" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="10" y="790" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-10" value="PANEN BANAANI KOORE PRÜGIKASTI" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="260" y="980" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-13" target="h3b48OMThnKU2D1GfSD8-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-13" value="võtan kapist&lt;div&gt;proteiinipulbri&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-14" target="h3b48OMThnKU2D1GfSD8-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-14" value="võtan&amp;nbsp; 25gg&amp;nbsp;&lt;div&gt;pulbrit&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1190" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-23" target="h3b48OMThnKU2D1GfSD8-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-23" value="võtan kapsit kreatiini" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-24" target="h3b48OMThnKU2D1GfSD8-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-24" value="panen seda 10 g topsi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-25" target="h3b48OMThnKU2D1GfSD8-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-45" value="EI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="h3b48OMThnKU2D1GfSD8-35">
+          <mxGeometry x="-0.5556" y="4" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-25" target="h3b48OMThnKU2D1GfSD8-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-44" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="h3b48OMThnKU2D1GfSD8-41">
+          <mxGeometry x="-0.2449" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-25" value="kas topsid lauapeal segavad mind?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="1560" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-26" value="panen topsid tagasi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="1680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-27" value="võtan külmutatud marjad&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1680" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-28" value="panen neljandiku topsi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry y="1830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-29" value="panen ülejäänud marjad tagasi külmkappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1940" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-30" value="võtan külkappist keeifri" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-20" y="2030" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-36" value="panen viieniku topsi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-30" y="2160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-37" target="h3b48OMThnKU2D1GfSD8-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-37" value="panen ülejäänud keefiri külkappi tagasi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-50" y="2280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-38" target="h3b48OMThnKU2D1GfSD8-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-38" value="võtan kapsit sauermikseri panen võrku" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="2390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-39" target="h3b48OMThnKU2D1GfSD8-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-39" value="ootan kuni smuuti on mulle meele järgi mikserdatud" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="2510" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-40" target="h3b48OMThnKU2D1GfSD8-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-40" value="Kas smuuti on valmis?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-170" y="2630" width="340" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-42" target="h3b48OMThnKU2D1GfSD8-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-42" value="panne miksri kinni pesen ära" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="2770" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-43" target="h3b48OMThnKU2D1GfSD8-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-43" value="panen miksiri tagasi kappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="2910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-46">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="3170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint y="3110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-46" value="kas laua peal on midagi?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-120" y="3040" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-48" target="h3b48OMThnKU2D1GfSD8-52">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="3130" />
+              <mxPoint y="3130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-48" value="panen topsid tagasi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="350" y="3045" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-49" target="h3b48OMThnKU2D1GfSD8-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-49" target="h3b48OMThnKU2D1GfSD8-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-49" value="PANEN BANAANI KOORE PRÜGIKASTI" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="200" y="3045" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-52" target="h3b48OMThnKU2D1GfSD8-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-52" value="Joon ots topsist valminud smuuti" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="3170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-53" target="h3b48OMThnKU2D1GfSD8-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-53" value="pesen topsi ära" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="3270" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-54" target="h3b48OMThnKU2D1GfSD8-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-54" value="panen topsi kappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="3390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-57" value="LÕPP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="3520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.617;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-27" target="h3b48OMThnKU2D1GfSD8-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.558;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-28" target="h3b48OMThnKU2D1GfSD8-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.558;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-29" target="h3b48OMThnKU2D1GfSD8-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.583;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-30" target="h3b48OMThnKU2D1GfSD8-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h3b48OMThnKU2D1GfSD8-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.625;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="h3b48OMThnKU2D1GfSD8-36" target="h3b48OMThnKU2D1GfSD8-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
