@@ -1,0 +1,43 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="SKxQ-VVSVWS0qcg5A-0G">
+    <mxGraphModel dx="1090" dy="1219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p-d9NPBeyLMwZnGljIs2-1" target="p-d9NPBeyLMwZnGljIs2-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-1" value="ALGUS" style="ellipse;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="90" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p-d9NPBeyLMwZnGljIs2-2" target="p-d9NPBeyLMwZnGljIs2-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-2" value="TEKITA STRINGI ANDMETÜÜPI MUUTUJA &quot;SÕNUM&quot;&amp;nbsp; MIS ON HETKEL TÜHI." style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="270" y="200" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p-d9NPBeyLMwZnGljIs2-10" target="p-d9NPBeyLMwZnGljIs2-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-10" value="KUVA KASUTAJALE SÕNUM &quot;HELLO WORLD!&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="305" y="350" width="250" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p-d9NPBeyLMwZnGljIs2-12" target="p-d9NPBeyLMwZnGljIs2-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-12" value="OOTA KUNI KASUTAJA SISESTAB MUUTJASSE &quot;SÕNUM&quot; MINIGISUGUNSE TEKSTI." style="whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="295" y="500" width="270" height="87.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p-d9NPBeyLMwZnGljIs2-14" target="p-d9NPBeyLMwZnGljIs2-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-14" value="KUVA KASUTAJALE MUUTUJAS &quot;SÕNUM&quot; OLEV TEKST." style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="295" y="630" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p-d9NPBeyLMwZnGljIs2-16" value="LÕPP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="740" width="260" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
