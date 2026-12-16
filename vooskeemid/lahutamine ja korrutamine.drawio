@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="PnpCEf-o65fMsBuR6ZUG">
+    <mxGraphModel dx="1090" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-1" target="WyZg60Yh6MiG8ctTJ_op-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-1" value="ALGUS" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="345" y="130" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-2" target="WyZg60Yh6MiG8ctTJ_op-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-2" value="Tekita täisarvu andmetüüpi muutuja &quot;arv1&quot;&amp;nbsp;&lt;div&gt;kus väärtus on hetkel 0.&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="270" y="260" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-5" target="WyZg60Yh6MiG8ctTJ_op-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-5" value="Tekita täisarvu andmetüüpi muutuja &quot;arv2&quot;&amp;nbsp;&lt;div&gt;kus väärtus on hetkel 0.&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="270" y="390" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-9" value="Kuva kasutajale sõnum &quot;sisesta esimene arv&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="270" y="510" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-11" value="Oota kuni kasutaja sisestab muutujasse &quot;arv1&quot; täisarv" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="630" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.45;entryY=0.067;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-9" target="WyZg60Yh6MiG8ctTJ_op-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-15" target="WyZg60Yh6MiG8ctTJ_op-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-15" value="Kuva kasutajale sõnum &quot;sisest teine arv&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="250" y="730" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.622;entryY=0.044;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-11" target="WyZg60Yh6MiG8ctTJ_op-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-17" value="Oota kuni kasutaja sisestab muutujasse &quot;arv2&quot; täisarv" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="285" y="870" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-21" target="WyZg60Yh6MiG8ctTJ_op-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-21" value="Tekidada täisarvu andmetüüpi muutuja &quot;lahutis&quot;&lt;div&gt;kus väärtuseks on muutuja &quot;arv2&quot; Lahutus muutujast &quot;arv1&quot;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="240" y="960" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.526;entryY=0.056;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-17" target="WyZg60Yh6MiG8ctTJ_op-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-24" target="WyZg60Yh6MiG8ctTJ_op-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-24" value="Tekita muutuja &quot;tulemus&quot; mille väärtuseks on muutuja &quot;lahutis&quot; korrutusetehte täisaarvuga 2&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="260" y="1100" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="WyZg60Yh6MiG8ctTJ_op-27" target="WyZg60Yh6MiG8ctTJ_op-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-27" value="Kuva kasutajale muutuja &quot;tulemus&quot; väärtus koos sõnumiga &quot;Sinu arvude kahekordne vahe on:&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="260" y="1260" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WyZg60Yh6MiG8ctTJ_op-29" value="LÕPP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="315" y="1370" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
